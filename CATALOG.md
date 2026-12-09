@@ -5,9 +5,9 @@ The sample catalog contains six fictional Kaporsha products for the storefront d
 | Product | Category | Price | Sizes |
 |---|---|---:|---|
 | Mrittika Cotton Kurti | Kurti | ৳2,850 | S–XL |
-| Shonar Everyday Panjabi | Panjabi | ৳3,650 | S–XXL |
 | Nodi Linen Blend Shirt | Everyday | ৳2,250 | S–XL |
 | Arshi Magenta Cotton Kurti | Kurti | ৳3,050 | S–XL |
-| Noborup Olive Panjabi | Panjabi | ৳3,450 | S–XXL |
+| Mustard Cotton Crew T-shirt | T-shirt | ৳1,350 | S–XXL |
+| Black Cotton Crew T-shirt | T-shirt | ৳1,350 | S–XXL |
 | Chaya Knit Cardigan | Knitwear | ৳3,250 | S–XL |
 The checkout is a local demo flow and does not represent live stock, payment, or delivery.

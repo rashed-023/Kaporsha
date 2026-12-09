@@ -1,6 +1,6 @@
 # Kaporsha + TryFit BD local demo
 
-Browse nine Kaporsha garments with dedicated product detail pages, upload a shopper photo for TryFit BD, select a size, add it to the bag, and place a demo order.
+Browse six Kaporsha garments with dedicated product detail pages, upload a shopper photo for TryFit BD, select a size, add it to the bag, and place a demo order.
 
 Start the TryFit API:
 
